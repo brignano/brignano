@@ -70,11 +70,10 @@ Running The Hartford's enterprise hackathons, coaching associates through the Te
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Other                    5 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Copilot                  11 mins             ███████████████████████░░   90.68 % 
-VS Code                  1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
 No Activity Tracked This Week
@@ -93,7 +92,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/06/2026 04:58:06 UTC
+ Last Updated on 12/07/2026 05:22:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
