@@ -54,9 +54,9 @@ Running The Hartford's enterprise hackathons, coaching associates through the Te
 
 **🐱 My GitHub Data** 
 
-> 📦 621.6 kB Used in GitHub's Storage 
+> 📦 618.6 kB Used in GitHub's Storage 
  > 
-> 🏆 4,396 Contributions in the Year 2026
+> 🏆 4,413 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -82,17 +82,17 @@ No Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               13 repos            ████████░░░░░░░░░░░░░░░░░   33.33 % 
-Python                   6 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-JavaScript               4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
-CSS                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+TypeScript               14 repos            █████████░░░░░░░░░░░░░░░░   35.00 % 
+Python                   6 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+CSS                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
 ```
 
 
 
 
- Last Updated on 12/17/2026 03:58:41 UTC
+ Last Updated on 12/18/2026 03:20:31 UTC
 <!--END_SECTION:waka-->
 
 </details>
