@@ -1,6 +1,6 @@
 # Anthony Brignano
 
-**Senior Staff Software Engineer** · Enterprise Platform Engineering @ The Hartford
+**Principal Staff Software Engineer** · Enterprise Platform Engineering @ The Hartford
 
 I build the internal developer platform behind The Hartford's engineering org — CI/CD, tooling, and the paved roads that make the right way the easy way. 4,000+ engineers on it today, heading toward all 8,000. Lately I'm making it AI-native.
 
