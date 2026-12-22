@@ -55,11 +55,17 @@ jobs:
           # published a weekly cost estimate. The all-time badge below is a real
           # measurement and stays.
           INPUT_SHOW_AI_CODING: false
+          # Weekly block (time zone, languages, editors, OS) — off. It printed
+          # "No Activity Tracked This Week" three times whenever the week was
+          # empty, which reads as idle to anyone visiting the profile.
+          INPUT_SHOW_TIMEZONE: false
+          INPUT_SHOW_LANGUAGE: false
+          INPUT_SHOW_EDITORS: false
+          INPUT_SHOW_OS: false
+          # "My GitHub Data" block — off. It printed "Not Opted to Hire" and
+          # storage used, neither of which a visitor needs.
+          INPUT_SHOW_SHORT_INFO: false
           # Composition metrics — kept. These say what the work actually is.
           INPUT_SHOW_AI_CODE_TIME: true
-          INPUT_SHOW_LANGUAGE: true
           INPUT_SHOW_LANGUAGE_PER_REPO: true
-          INPUT_SHOW_EDITORS: true
-          INPUT_SHOW_OS: true
-          INPUT_SHOW_SHORT_INFO: true
           INPUT_UPDATED_DATE_FORMAT: "%m/%d/%Y %H:%M:%S"

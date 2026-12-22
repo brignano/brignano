@@ -52,33 +52,6 @@ Running The Hartford's enterprise hackathons, coaching associates through the Te
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-558%20hrs%2024%20mins-blue?style=flat)
 
-**🐱 My GitHub Data** 
-
-> 📦 755.5 kB Used in GitHub's Storage 
- > 
-> 🏆 4,765 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 36 Public Repositories 
- > 
-> 🔑 11 Private Repositories 
- > 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/New_York
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
 **I Mostly Code in TypeScript** 
 
 ```text
