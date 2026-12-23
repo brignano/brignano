@@ -55,17 +55,17 @@ Running The Hartford's enterprise hackathons, coaching associates through the Te
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            █████████░░░░░░░░░░░░░░░░   35.00 % 
-Python                   5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-CSS                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+TypeScript               14 repos            █████████░░░░░░░░░░░░░░░░   34.15 % 
+Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
 ```
 
 
 
 
- Last Updated on 12/22/2026 04:56:27 UTC
+ Last Updated on 12/23/2026 04:08:04 UTC
 <!--END_SECTION:waka-->
 
 </details>
