@@ -48,24 +48,24 @@ Running The Hartford's enterprise hackathons, coaching associates through the Te
 <summary>📈 &nbsp;<b>Coding activity</b> — refreshed nightly</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C963%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C965%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-558%20hrs%2059%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-560%20hrs%205%20mins-blue?style=flat)
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            █████████░░░░░░░░░░░░░░░░   34.15 % 
-Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-JavaScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+TypeScript               14 repos            ████████░░░░░░░░░░░░░░░░░   33.33 % 
+JavaScript               5 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+CSS                      3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Astro                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
 ```
 
 
 
 
- Last Updated on 12/28/2026 03:59:06 UTC
+ Last Updated on 12/29/2026 05:22:16 UTC
 <!--END_SECTION:waka-->
 
 </details>
